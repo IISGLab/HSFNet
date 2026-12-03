@@ -1,4 +1,6 @@
-# HSFNet
-The official code of HSFNet.
+# HSFNet: A Unified Hybrid-Scale Fusion Backbone for Electricity Time Series Analysis
 
-The paper is currently under review; once it is accepted, the code will be released.
+HSFNet (Hybrid-Scale Fusion Network) is a unified framework that learns to combine multi-scale representations with explicit periodic enhancement.
+
+
+Currently, the paper is under review. Once it is accepted, the code will be released.
